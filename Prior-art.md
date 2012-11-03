@@ -5,7 +5,7 @@
 - http://www.haskell.org/haskellwiki/Functional_Reactive_Programming
 - http://conal.net/papers/push-pull-frp/
 - http://elm-lang.org/
-- 
+
 ### Scala
 
 - http://www.seadowg.com/echo/
@@ -17,7 +17,6 @@ http://docs.racket-lang.org/frtime/index.html
 ### Other
 
 - http://www.flapjax-lang.org/tutorial/
--
 
 ### Videos
 
