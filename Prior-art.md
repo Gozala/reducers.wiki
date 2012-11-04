@@ -4,7 +4,6 @@
 
 - http://www.haskell.org/haskellwiki/Functional_Reactive_Programming
 - http://conal.net/papers/push-pull-frp/
-- http://elm-lang.org/
 
 ### Scala
 
@@ -12,10 +11,16 @@
 
 ### Racket
 
-http://docs.racket-lang.org/frtime/index.html
+- http://docs.racket-lang.org/frtime/index.html
+
+### Clojure
+
+- https://github.com/ztellman/lamina/wiki/Channels-new
 
 ### Other
 
+- http://www.testblogpleaseignore.com/wp-content/uploads/2012/04/thesis.pdf
+- http://elm-lang.org/
 - http://www.flapjax-lang.org/tutorial/
 
 ### Videos
