@@ -211,9 +211,13 @@ Wed Nov 21 2012 17:13:46 GMT-0800 (PST) quux
 
 Of course this code is not ideal, but that's because it was optimized for illustration
 purposes. The main take away is that **input** and **output** can trivially coordinate
-without and no code in between needs to care about this. This very powerful in closed
-environments like node where all the inputs and outputs are provided by bindings, there
-for all the coordination could be managed without concerning user space code.
+without and no code in between needs to care about this.
+
+This very powerful since non of the code in the library needs to know or care about things
+like "back pressure" or other coordination between input and output. This is suits perfectly
+closed environments like node where all the inputs and outputs are provided by bindings written
+in other language, since all the coordination could be managed outside without concerning user
+space code.
 
 Real example of "back pressure" handling via reducers can be found in [fs-reduce][] library.
 
