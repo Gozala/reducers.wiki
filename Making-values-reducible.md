@@ -168,6 +168,7 @@ find some already existing libraries useful to look at:
 - [stream-reduce](https://github.com/Gozala/stream-reduce) - Node streams made reducible
 - [callback-reduce](https://github.com/Gozala/callback-reduce) - Callbacks made reducible
 - [dom-reduce](https://github.com/Gozala/dom-reduce) - Reducible DOM APIs
+- [http-reduce](https://github.com/Gozala/http-reduce) - Reducible HTTP library (XHR only so far)
 
 [reduce]:https://github.com/Gozala/reducible/blob/master/reduce.js
 [reduced]:https://github.com/Gozala/reducible/blob/master/reduced.js
