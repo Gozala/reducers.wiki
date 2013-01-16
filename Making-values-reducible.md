@@ -10,7 +10,7 @@ of it will be reducible or just create a fresh reducible value.
 
 ## Make reducible value
 
-The core of this library is defined in a separate library [reducbile]
+The core of this library is defined in a separate library [reducible]
 (https://github.com/Gozala/reducible), which exports a same named
 function [reducible][] allowing creation of reducible values:
 
