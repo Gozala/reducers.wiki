@@ -1,6 +1,6 @@
 # Rationale
 
-NodeJS streams have a notion of back pressure. What that means is that sometimes an **input** may emit it's content faster than that content can be written to an **output**. Individual streams may throw away excess content or queue it. Back pressure allows NodeJS output to throttle its input.
+NodeJS streams have a notion of back pressure. What that means is that sometimes an **input** may emit it's content faster than it can be written to an **output**. Individual streams may throw away excess content or queue it. Back pressure allows NodeJS output to throttle its input.
 
 In general, an application may want to impose additional throttling strategies, e.g. negotiate a throughput rate. Implementing additional strategies (beyond back pressure) under streams tends to result in coupled code.  This document explains how reducers handle back pressure and additional throttling strategies without coupling.
 
