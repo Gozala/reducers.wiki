@@ -1,15 +1,8 @@
 # Rationale
 
-NodeJS streams have a notion of "back pressure". What that means is that sometimes
-**input** may emit it's content faster than it can be written to the **output**, in
-such cases there's a need to do a speed balancing, either by occasionally pausing
-of an **input** or by queuing content or maybe even by negotiation of a throughput.
-There is no silver right or wrong answer it all depends on protocols input and output
-are representing hardware and of course application itself.
+NodeJS streams have a notion of back pressure. What that means is that sometimes an **input** may emit it's content faster than that content can be written to an **output**. Individual streams may throw away excess content or queue it. Back pressure allows NodeJS output to throttle its input.
 
-Some solutions in node ecosystem had problems with handling "back pressure" and in
-general considered to be hard problem. This document explains why "back pressure"
-is not a problem for reducers and how that can be managed.
+In general, an application may want to impose additional throttling strategies, e.g. negotiate a throughput rate. Implementing additional strategies (beyond back pressure) under streams tends to result in coupled code.  This document explains how reducers handle back pressure and additional throttling strategies without coupling.
 
 # Direct input / output data flow
 
